@@ -67,4 +67,4 @@ file to get lazy loading across the board.
 
 
 [lozad]: https://github.com/ApoorvSaxena/lozad.js
-[figure-include]: https://github.com/mdjnewman/mdjnewman.github.io/blob/master/_includes/figure.html
+[figure-include]: https://github.com/mdjnewman/mdjnewman.github.io/blob/main/_includes/figure.html
