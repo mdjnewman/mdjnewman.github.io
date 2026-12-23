@@ -9,3 +9,7 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    # Wait until a release is a week old before raising a PR for it. This does
+    # not apply to security updates, which are always raised immediately.
+    cooldown:
+      default-days: 7

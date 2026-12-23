@@ -15,7 +15,7 @@ author:
   name:              Matt Newman
   url:               https://mdjnewman.me
 
-exclude: [".editorconfig", ".gitignore", "CNAME", "Gemfile", "Gemfile.lock", "README.md"]
+exclude: [".editorconfig", ".gitignore", "CNAME", "Gemfile", "Gemfile.lock", "README.md", "vendor"]
 include: [".well-known"]
 
 plugins:
