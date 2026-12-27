@@ -42,3 +42,14 @@ The first photo in a post is also its preview image when the post is shared. Set
 ## Deployment
 
 GitHub Actions builds and deploys every push to `main`, using `.github/workflows/build.yml`.
+
+It doesn't deploy if `check-404s.rb` finds a broken link within the site, or an address in
+`_addresses.txt` that no longer works. After adding a page, photo or other file, add its
+address to that list:
+
+```sh
+docker run --rm --env JEKYLL_ENV=production \
+  --volume "$PWD":/app --volume mdjnewman-site-gems:/usr/local/bundle --workdir /app \
+  mdjnewman-site bash -c 'bundle install && bundle exec jekyll build &&
+    bundle exec ruby check-404s.rb --update'
+```

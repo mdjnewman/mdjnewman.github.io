@@ -9,3 +9,6 @@ group :jekyll_plugins do
   gem 'jekyll-sitemap'
   gem 'jekyll_picture_tag'
 end
+
+# Used by check-404s.rb
+gem 'nokogiri'
