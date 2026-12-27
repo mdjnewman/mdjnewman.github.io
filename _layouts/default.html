@@ -11,19 +11,26 @@
     <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
          content to avoid any CSS collisions with our real content. -->
     <div class="wrap">
-      <div class="masthead">
+      <header class="masthead">
         <div class="container">
-          <h3 class="masthead-title">
-            <a href="{{ "/" | relative_url }}" title="Home">{{ site.title }}</a>
-            <small>{{ site.tagline }}</small>
-            <a href="{{ "/feeds" | relative_url }}"><img src="{{ "/public/images/icons/rss-feed.svg" | relative_url }}" alt="RSS Icon" style="height: 0.75em; float: right;"/></a>
-          </h3>
+          <a class="masthead-title" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+          <!-- Hidden on narrow screens, which use the sidebar instead -->
+          <nav class="masthead-nav" aria-label="Main">
+            {% include nav-links.html class="masthead-nav-item" %}
+          </nav>
+          <a class="masthead-feeds" href="{{ "/feeds/" | relative_url }}"><img src="{{ "/public/images/icons/rss-feed.svg" | relative_url }}" alt="RSS feeds" width="15" height="15"></a>
         </div>
-      </div>
+      </header>
 
       <main class="container content" id="content">
         {{ content }}
       </main>
+
+      <footer class="footer">
+        <div class="container">
+          <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.</p>
+        </div>
+      </footer>
     </div>
 
     <noscript>

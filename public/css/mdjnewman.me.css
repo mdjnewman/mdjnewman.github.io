@@ -167,3 +167,121 @@ video {
   outline-color: #fff;
   outline-offset: -2px;
 }
+
+/* Masthead: the title, the main navigation and a link to the feeds */
+.masthead .container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.masthead-title {
+  grid-column: 2;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -.025rem;
+  color: #505050;
+}
+
+.masthead-nav {
+  display: none;
+}
+
+.masthead-feeds {
+  grid-column: 3;
+  justify-self: end;
+}
+
+.masthead-feeds img {
+  margin: 0;
+  border-radius: 0;
+}
+
+@media (min-width: 48em) {
+  .masthead .container {
+    display: flex;
+    gap: 1.25rem;
+  }
+
+  .masthead-nav {
+    display: flex;
+    gap: 1.25rem;
+    margin-left: auto;
+    font-family: "PT Sans", Helvetica, Arial, sans-serif;
+    font-size: .9rem;
+  }
+
+  .masthead-nav-item {
+    padding: .25rem 0;
+    color: #505050;
+    border-bottom: 2px solid transparent;
+  }
+
+  .masthead-nav-item.active {
+    border-color: #505050;
+  }
+
+  .masthead-nav-item:hover,
+  .masthead-nav-item:focus {
+    text-decoration: none;
+    border-color: #2076b2;
+  }
+
+  /* Also covers the window being widened while the sidebar is open */
+  .sidebar-toggle,
+  .sidebar {
+    display: none;
+  }
+
+  .sidebar-toggle[aria-expanded="true"] ~ .wrap {
+    transform: none;
+  }
+}
+
+/* Lists of posts */
+.intro {
+  margin-bottom: 2.5rem;
+}
+
+.post-summary {
+  margin: 1.5rem 0 2rem;
+}
+
+.post-summary .post-title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.post-meta {
+  margin-bottom: .25rem;
+  font-size: .875rem;
+  color: #717171;
+}
+
+.post-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.post-list li {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: .25rem;
+}
+
+.post-list time {
+  flex: 0 0 3.5rem;
+  color: #717171;
+}
+
+.footer {
+  padding: 1rem 0;
+  font-size: .875rem;
+  color: #717171;
+  border-top: 1px solid #eee;
+}
+
+.footer p {
+  margin: 0;
+}

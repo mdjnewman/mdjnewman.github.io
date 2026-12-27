@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- comment -%}
+  Lists every post in the category given by `category` in the page's front matter.
+{%- endcomment %}
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  {{ content }}
+
+  {% assign years = site.categories[page.category] | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in years %}
+  <h2>{{ year.name }}</h2>
+  <ul class="post-list">
+    {% for post in year.items %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</div>
