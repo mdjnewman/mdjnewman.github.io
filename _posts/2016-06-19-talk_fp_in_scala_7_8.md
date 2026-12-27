@@ -19,4 +19,4 @@ along with a link to the slides.
 See [http://talks.bfpg.org/past.html](http://talks.bfpg.org/past.html) for
 other past BFPG presentations.
 
-<div class='embed-container'><iframe src='https://www.youtube.com/embed/ZSKeOZMoWUg' frameborder='0' allowfullscreen></iframe></div>
+<div class='embed-container'><iframe title='YouTube video: Functional Programming in Scala, chapters 7 and 8' src='https://www.youtube.com/embed/ZSKeOZMoWUg' frameborder='0' allowfullscreen></iframe></div>

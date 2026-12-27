@@ -15,14 +15,7 @@ was to the peak of Angels Landing, a 454 m high rock formation (total elevation
 way. It's only 3.9 km to the top, but it felt much longer given the elevation
 and the temperature (it was about 40 °C).
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1657750517/embed/9db6088168e13072810be6087f41781930c9bd25'>
-  </iframe>
-</div>
+{% include strava.html id="1657750517" name="Angels Landing" %}
 
 The photo below was taken from somewhere near the start of the trail, Angels
 Landing is the peak in the foreground of the photo on the left side.
@@ -44,6 +37,7 @@ opportunity to walk the Pa'rus Trail to the second bus stop.
 
 <div class='embed-container'>
   <iframe
+    title="Map: walking route"
     frameborder='0'
     allowfullscreen
     src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyD6cA8LWv7uQJ1xjY-0JRY5EUZmYQ4c5tM&mode=walking&maptype=satellite&waypoints=37.206516,-112.979377|37.212537,-112.976610&origin=37.2018188,-112.9867853&destination=37.2181360,-112.9740688">
@@ -66,14 +60,7 @@ nice change of landscape and the canyon walls also offered some protection from
 the sun.
 
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1657750209/embed/fecc7c4af20cb5f69ef4773f137cab65032c7ab9'>
-  </iframe>
-</div>
+{% include strava.html id="1657750209" name="Observation Point" %}
 
 
 {% include figure.html src="/public/images/2018/06/zion-national-park-and-las-vegas/20180623_093726.jpg" %}

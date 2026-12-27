@@ -47,14 +47,7 @@ The first hike was the [Mount Zion Loop - Sturtevant to Winter Creek
 Trail][mount-zion-loop]
 
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/2005518938/embed/074b807223830592bd5d1b564b573300bf02e53f'>
-  </iframe>
-</div>
+{% include strava.html id="2005518938" name="Mount Zion Loop - Sturtevant to Winter Creek" %}
 
 {% include figure.html src="/public/images/2019/01/california/20181207-mt-zion-loop.jpg" %}
 {% include figure.html src="/public/images/2019/01/california/20181207-take-care.jpg" %}

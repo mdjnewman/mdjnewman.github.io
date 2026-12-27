@@ -17,14 +17,7 @@ The first hike I did there was up Cadillac Mountain along the [South Ridge
 Trail][alltrails-cadillac-mtn]. Cadillac Mountain is the highest point along
 the North Atlantic seaboard (though it's still not very high at 466 meters).
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1917163320/embed/31b00d9d51ec1a74590987901c80c1fd214d39ec'>
-  </iframe>
-</div>
+{% include strava.html id="1917163320" name="Cadillac Mountain south ridge trail" %}
 
 The weather wasn't great to start, but the views were still worth the effort.
 
@@ -49,14 +42,7 @@ Path][alltrails-murray-young] which had amazing fall colours on display.
 The second hike for the day was [The Beehive Loop Trail][alltrails-beehive],
 plus a little of the Champlain North Ridge Trail.
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1917162852/embed/b4a519b045edae60d0bd3646e2822ff4cd0358e4'>
-  </iframe>
-</div>
+{% include strava.html id="1917162852" name="The Beehive" %}
 
 The clouds had been well and truly blown away by this point!
 

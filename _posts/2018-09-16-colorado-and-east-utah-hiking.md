@@ -15,6 +15,7 @@ Springs on the way back to Denver.
 
 <div class='embed-container'>
   <iframe
+    title="Map: Colorado and Utah road trip route"
     src="https://www.google.com/maps/d/embed?mid=1XJPhd8-ZP3TWR_VysoSY3jKWchkrHLMT"
     width="640"
     height="480">
@@ -46,21 +47,14 @@ Boulder Open Space
 First up was Chautauqua Park in Boulder, CO. A couple of colleagues based in
 Denver/Boulder recommended hiking here, and I'm glad I listened.
 
-The route below is a combination of the [Royal Arch
+The route was a combination of the [Royal Arch
 Trail](https://www.alltrails.com/explore/trail/us/colorado/royal-arch-trail),
 [First and Second Flatiron
 Loop](https://www.alltrails.com/explore/trail/us/colorado/first-and-second-flatiron-hike)
 and the [Green Mountain
 Loop](https://www.alltrails.com/explore/trail/us/colorado/green-mountain-loop).
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1826180233/embed/ad5917711b8d46570bd7a50d95d43120ed0af8fc'>
-  </iframe>
-</div>
+{% include strava.html id="1826180233" name="Boulder Open Space" %}
 
 The hike had amazing views of the
 [Flatirons](https://en.wikipedia.org/wiki/Flatirons) & Royal Arch:
@@ -87,14 +81,7 @@ and [Sky Pond via Glacier
 Gorge](https://www.alltrails.com/explore/trail/us/colorado/sky-pond-via-glacier-gorge-trail)
 trails.
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1828596174/embed/c73a156c2f567edc61b0dcb1d0e1cd9d5735ae04'>
-  </iframe>
-</div>
+{% include strava.html id="1828596174" name="Emerald Lake &amp; Sky Pond" %}
 
 The mountain lakes & aspens were spectacular:
 
@@ -124,14 +111,7 @@ trail was amazing, with the 88 meter Landscape Arch a highlight.
 
 {% include figure.html src="/public/images/2018/09/hiking/20180909_160527.jpg" %}
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1831433196/embed/0b453ca28509905f90e9ae3caf8278529fa44172'>
-  </iframe>
-</div>
+{% include strava.html id="1831433196" name="Devils Garden" %}
 
 Canyonlands National Park
 -------------------------
@@ -145,14 +125,7 @@ Loop](https://www.alltrails.com/explore/trail/us/utah/chesler-park) was one of
 the highlights of the whole trip. The landscape looks other-wordly at times,
 and it was a lightly trafficked trail.
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1833122015/embed/13de98620c7a67cec52cf774f35e6f55f65b668d'>
-  </iframe>
-</div>
+{% include strava.html id="1833122015" name="Chesler Park Loop" %}
 
 {% include figure.html src="/public/images/2018/09/hiking/20180910_085945.jpg" %}
 {% include figure.html src="/public/images/2018/09/hiking/20180910_093206.jpg" %}

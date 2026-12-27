@@ -14,14 +14,7 @@ below.
 
 The first hike we did on Friday was the [Mount Olympus trail][alltrails-mt-olympus]:
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1900970223/embed/4221c964a0e393669ad30dd24af96870ca6ed757'>
-  </iframe>
-</div>
+{% include strava.html id="1900970223" name="Mt Olympus" %}
 
 It was a long, steep climb but the views from the top were worth it!
 
@@ -32,14 +25,7 @@ The group I was with continued on to Lake Tahoe on Saturday, but I stayed in
 the area to do a couple more hikes. First up was the [Lake Blanche
 Trail][alltrails-lake-blanche]:
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1902668365/embed/8951e71c047d8bef47a4d2c306a7173d803fd838'>
-  </iframe>
-</div>
+{% include strava.html id="1902668365" name="Lake Blanche Trail" %}
 
 {% include figure.html src="/public/images/2018/10/slc/lake-blanche-1.jpg" %}
 {% include figure.html src="/public/images/2018/10/slc/lake-blanche-2.jpg" %}
@@ -48,14 +34,7 @@ Trail][alltrails-lake-blanche]:
 
 After Lake Blanche was [Bells Canyon Trail][alltrails-bells-canyon]:
 
-<div class='embed-container'>
-  <iframe
-    frameborder='0'
-    allowtransparency='true'
-    scrolling='no'
-    src='https://www.strava.com/activities/1903069395/embed/394548f676a830e5f86f27f2d3ea8c6e58fdfadc'>
-  </iframe>
-</div>
+{% include strava.html id="1903069395" name="Bells Canyon Trail" %}
 
 This trail started out looking very different to the snow that was at Lake
 Blanche, but there was lots of snow on the trail by the top.
