@@ -13,12 +13,15 @@
     stops them pairing new pages with old styles.
   {% endcomment %}
   {% assign css_version = site.time | date: "%s" %}
+  <!-- Fonts used at the top of every page -->
+  <link rel="preload" href="{{ "/public/fonts/pt-serif-400.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "/public/fonts/pt-sans-400.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+
   <!-- CSS -->
   <link rel="stylesheet" href="{{ "/public/css/poole.css" | relative_url }}?v={{ css_version }}">
   <link rel="stylesheet" href="{{ "/public/css/syntax.css" | relative_url }}?v={{ css_version }}">
   <link rel="stylesheet" href="{{ "/public/css/lanyon.css" | relative_url }}?v={{ css_version }}">
   <link rel="stylesheet" href="{{ "/public/css/mdjnewman.me.css" | relative_url }}?v={{ css_version }}">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
 
   <!-- Icons -->
   <link rel="icon" href="{{ "/favicon.ico" | relative_url }}" sizes="32x32">
