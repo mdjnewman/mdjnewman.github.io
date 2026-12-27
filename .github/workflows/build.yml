@@ -1,7 +1,10 @@
-name: Build
+name: Build and deploy
 
 on:
+  push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -17,7 +20,39 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      # jekyll_picture_tag resizes images with libvips
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libvips-tools
+      # Resizing every image takes a few minutes, so reuse them until an image or
+      # setting changes. There are deliberately no restore-keys: a partial match
+      # would keep publishing resized copies of images that have been deleted.
+      - uses: actions/cache@v6
+        with:
+          path: _site/generated
+          key: images-${{ hashFiles('public/images/**', '_data/picture.yml', 'Gemfile.lock') }}
       - run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          # Needed for .well-known
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
 
   # Merge Dependabot PRs once the site builds with the updated gems. This is a
   # separate job so that the write token is never exposed to the gems' code.
@@ -26,11 +61,16 @@ jobs:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: write
       pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
       - run: gh pr merge "$PR_URL" --rebase --match-head-commit "$HEAD_SHA"
         env:
-          GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ github.event.pull_request.html_url }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      # Merges made with this token don't trigger the push event above
+      - run: gh workflow run build.yml --ref main

@@ -1,0 +1,17 @@
+# Settings for jekyll_picture_tag, used by _includes/figure.html.
+# https://rbuchberger.github.io/jekyll_picture_tag/
+presets:
+  figure:
+    formats: [webp, original]
+    widths: [400, 640, 960, 1280]
+    size: 640px
+    sizes:
+      narrow: calc(100vw - 7rem)
+    fallback_width: 960
+    dimension_attributes: true
+    nomarkdown: false
+    attributes:
+      img: loading="lazy" decoding="async"
+
+media_queries:
+  narrow: 'max-width: 56em'

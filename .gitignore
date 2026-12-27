@@ -43,3 +43,5 @@ bower_components
 
 # jekyll specific
 .jekyll-metadata
+
+.jekyll-cache

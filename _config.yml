@@ -19,7 +19,13 @@ author:
 exclude: [".editorconfig", ".gitignore", "CNAME", "Gemfile", "Gemfile.lock", "README.md", "dev.sh", "vendor"]
 include: [".well-known"]
 
+# Image resizing. The presets are in _data/picture.yml
+picture:
+  output: generated
+  suppress_warnings: true
+
 plugins:
+  - jekyll_picture_tag
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
