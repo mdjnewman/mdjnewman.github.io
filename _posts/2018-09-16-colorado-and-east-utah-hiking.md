@@ -95,7 +95,7 @@ looking for food:
 
 <!-- ffmpeg -i *.mp4 -vcodec libvpx-vp9 -b:v 700K -filter:v scale=-1:480 -threads 4 -an marmot.webm -->
 
-{% include video.html src="/public/images/2018/09/hiking/marmot.webm" alt="Marmot sitting among rocks near a hiker" width="853" height="480" %}
+{% include video.html src="/public/images/2018/09/hiking/marmot.webm" alt="Marmot sitting among rocks near a hiker" width="1280" height="720" %}
 
 Arches National Park
 --------------------

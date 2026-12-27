@@ -81,7 +81,7 @@ Beautiful beaches along the way:
 
 Elephant seals:
 
-{% include video.html src="/public/images/2019/01/california/20181227_110553-seals.webm" alt="Elephant seals lying on a sandy beach" width="853" height="480" %}
+{% include video.html src="/public/images/2019/01/california/20181227_110553-seals.webm" alt="Elephant seals lying on a sandy beach" width="1280" height="720" %}
 
 <p></p>
 

@@ -26,7 +26,7 @@ The weather wasn't great to start, but the views were still worth the effort.
 
 Some pretty strong winds had the clouds blown away in no time!
 
-{% include video.html src="/public/images/2018/10/acadia/cadillac-3.webm" alt="Me on top of Cadillac Mountain in strong wind, with clouds moving quickly behind" width="853" height="480" %}
+{% include video.html src="/public/images/2018/10/acadia/cadillac-3.webm" alt="Me on top of Cadillac Mountain in strong wind, with clouds moving quickly behind" width="1280" height="720" %}
 
 {% include figure.html src="/public/images/2018/10/acadia/cadillac-4.jpg" alt="View from Cadillac Mountain over autumn forest to a sunlit ocean" %}
 {% include figure.html src="/public/images/2018/10/acadia/cadillac-5.jpg" alt="Panorama from Cadillac Mountain under a clearing blue sky" %}

@@ -57,7 +57,7 @@ On Sunday I went to [Shark Valley](https://en.wikipedia.org/wiki/Shark_Valley)
 in the Everglades where I hired a bike and rode a 24 km loop. There were so
 many alligators!
 
-{% include video.html src="/public/images/2018/04/fl/alligator-trimmed.webm" alt="Alligators in the water beside a cycle path in the Everglades" width="853" height="480" %}
+{% include video.html src="/public/images/2018/04/fl/alligator-trimmed.webm" alt="Alligators in the water beside a cycle path in the Everglades" width="1280" height="720" %}
 <!--
 ffmpeg -ss 00:00:00 -i alligator.mp4 -t 00:00:08 -acodec copy -vcodec copy -async 1 -y alligator-trimmed.mp4
 ffmpeg -i alligator-trimmed.mp4 -vcodec libvpx-vp9 -b:v 700K -filter:v scale=-1:480 -r 10 -threads 4 -an alligator-trimmed.webm

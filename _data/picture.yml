@@ -1,4 +1,4 @@
-# Settings for jekyll_picture_tag, used by _includes/figure.html.
+# Settings for jekyll_picture_tag, used by _includes/.
 # https://rbuchberger.github.io/jekyll_picture_tag/
 presets:
   figure:
@@ -12,6 +12,12 @@ presets:
     nomarkdown: false
     attributes:
       img: loading="lazy" decoding="async"
+
+  # Used by _includes/video.html. Browsers can't lazy-load posters, so keep them small.
+  poster:
+    markup: direct_url
+    fallback_width: 640
+    fallback_format: webp
 
 media_queries:
   narrow: 'max-width: 56em'

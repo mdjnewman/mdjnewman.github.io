@@ -19,6 +19,14 @@ Add photos at full size, and Jekyll makes the smaller versions:
 {% include figure.html src="/public/images/2018/05/dc/capitol.jpg" alt="What the photo shows" %}
 ```
 
+Encode videos like this, which also removes the sound and metadata, and save a frame as the poster:
+
+```sh
+ffmpeg -i in.mp4 -map_metadata -1 -an -c:v libvpx-vp9 -crf 33 -b:v 2500k \
+  -vf scale=1280:-2,format=yuv420p clip.webm
+ffmpeg -i clip.webm -frames:v 1 -q:v 4 clip.jpg
+```
+
 See the comments in `_includes/figure.html` and `_includes/video.html` for all the options.
 Remove location data from photos before committing them.
 

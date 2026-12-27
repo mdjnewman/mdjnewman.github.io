@@ -4,14 +4,15 @@
 
   src      Path to the .webm file, starting with /public/images/
   alt      Describes the video for people who can't see it
-  width    Width of the video in pixels
-  height   Height of the video in pixels
+  width    Width to show it at, in pixels. Shrinks to fit the page.
+  height   Height to show it at, in pixels
   caption  Optional text to show below the video
 {%- endcomment -%}
+{%- assign poster = include.src | remove_first: '/' | replace: '.webm', '.jpg' -%}
 <figure>
   <video controls loop muted playsinline preload="none"
     width="{{ include.width }}" height="{{ include.height }}"
-    poster="{{ include.src | replace: '.webm', '.jpg' | relative_url }}"
+    poster="{% picture poster "{{ poster }}" %}"
     aria-label="{{ include.alt | escape_once }}">
     <source src="{{ include.src | relative_url }}" type="video/webm; codecs=vp9">
   </video>
