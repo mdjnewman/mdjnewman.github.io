@@ -71,5 +71,9 @@
         });
       })(document);
     </script>
+
+    {% if content contains 'data-lightbox' %}
+    {% include lightbox.html %}
+    {% endif %}
   </body>
 </html>

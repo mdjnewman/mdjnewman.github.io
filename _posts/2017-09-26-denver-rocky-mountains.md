@@ -40,24 +40,20 @@ A few random facts from the visit:
 * If attacked by a black bear, fight back
 * Up high, where the trees can only grow for a few months a year, a tree thats
   2-3 inches thick might be 80 years old
-* A building that's part of the [Denver art gallery contains no right
-  angles](https://drive.google.com/file/d/1eIpaaVr7gU5Fg-QePmGeoYspBDsEuS_ObA/view)
-* The [eagle atop the Denver local government
-  building](https://drive.google.com/file/d/1cQMoRWfIDpQ8Xmd7SO1UeU0s-fSeoRkBBA/view?usp=sharing)
+* A building that's part of the {% include photo-link.html src="/public/images/2017/09/denver-art-museum.jpg" text="Denver art gallery contains no right angles" alt="Angular, metal-clad wing of the Denver Art Museum, with a red sculpture in front" %}
+* The {% include photo-link.html src="/public/images/2017/09/denver-eagle.jpg" text="eagle atop the Denver local government building" alt="Gold eagle with raised wings on top of a stone clock tower" %}
   was made by someone who hated the mayor who planned the construction of the
   whole building.  Apparently you only see eagles with their wings in that
   position when they're a) about to take off, or b) defacating
 * In Denver, 1% of every public construction project must be set aside for a
   public art installation nearby the building
 * The Denver mint makes coins for China
-* [This art
-  piece](https://drive.google.com/file/d/1tvzH6a_vk6XEZz7HbwBbxFB_Z6Csnvc1qw/view?usp=sharing)
+* {% include photo-link.html src="/public/images/2017/09/denver-horse-chair.jpg" text="This art piece" alt="Sculpture of a horse standing on a giant red chair" %}
   was meant to be for a primary school and was trying to make a statement about
   the perspective of children (the horse atop the chair is actually a full size
   horse). However, the school didn't like it and it ended up at the library.
   Another installation at the convention center pokes a bit of fun at this piece.
-* ['Iseewhatyoumean' is the name of a huge blue
-  bear](https://drive.google.com/file/d/1q3jT5uW1ZZZwpYye8JbX1sOoaMjkzc4jDA/view?usp=sharing)
+* {% include photo-link.html src="/public/images/2017/09/denver-blue-bear.jpg" text="'Iseewhatyoumean' is the name of a huge blue bear" alt="Giant blue bear sculpture peering in through the glass wall of the convention center" %}
   who's always trying too see what's happening in the Denver convention center,
   and is consistently voted the favorite public are installation
 

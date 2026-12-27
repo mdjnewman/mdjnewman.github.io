@@ -1,0 +1,13 @@
+{%- comment -%}
+  A link in a sentence that opens a photo, without showing it on the page. See
+  _includes/lightbox.html for how it opens.
+
+  src   Path to the photo, starting with /public/images/
+  text  Text of the link. Can contain HTML.
+  alt   Describes the photo. Also shown as its caption.
+
+  The href comes last so that social-image.html only finds photos shown on the page.
+{%- endcomment -%}
+{%- assign path = include.src | remove_first: '/' -%}
+<a data-lightbox="{% picture lightbox "{{ path }}" %}" data-caption="{{ include.alt | escape_once }}" href="{{ include.src | relative_url }}">{{ include.text }}</a>
+{%- comment -%} Stops a space appearing after the link {%- endcomment -%}

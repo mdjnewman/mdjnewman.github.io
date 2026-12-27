@@ -13,6 +13,12 @@ presets:
     attributes:
       img: loading="lazy" decoding="async"
 
+  # Used by _includes/lightbox.html
+  lightbox:
+    markup: direct_url
+    fallback_width: 2000
+    fallback_format: webp
+
   # Used by _includes/video.html. Browsers can't lazy-load posters, so keep them small.
   poster:
     markup: direct_url

@@ -1,0 +1,58 @@
+{%- comment -%}
+  Opens photos on top of the page, for links with these attributes:
+
+  data-lightbox  Address of the photo to show
+  data-caption   Optional caption. Defaults to the figure's caption, then the image's alt text.
+  href           The full-size original. Opens as normal without JavaScript, or in a new tab.
+{%- endcomment -%}
+<dialog class="lightbox" aria-label="Photo">
+  <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+  <img alt="">
+  <p><span class="lightbox-caption"></span> <a class="lightbox-original">Full size</a></p>
+</dialog>
+
+<script>
+  (function(document) {
+    var dialog = document.querySelector('.lightbox');
+    var photo = dialog.querySelector('img');
+    var caption = dialog.querySelector('.lightbox-caption');
+    var original = dialog.querySelector('.lightbox-original');
+
+    // Old browsers just follow the links
+    if (!dialog.showModal) return;
+
+    document.addEventListener('click', function(e) {
+      var link = e.target.closest('a[data-lightbox]');
+      // Leave clicks that open a new tab or window alone
+      if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+
+      var thumbnail = link.querySelector('img');
+      var figcaption = link.parentNode.querySelector('figcaption');
+      var alt = thumbnail ? thumbnail.alt : '';
+
+      if (link.dataset.caption) {
+        caption.textContent = link.dataset.caption;
+      } else if (thumbnail && figcaption) {
+        caption.innerHTML = figcaption.innerHTML;
+      } else {
+        caption.textContent = alt;
+      }
+      // Don't describe the photo twice
+      photo.alt = caption.textContent === alt ? '' : alt;
+      photo.src = link.dataset.lightbox;
+      original.href = link.href;
+      dialog.showModal();
+    });
+
+    // The dialog fills the window, so this covers clicks anywhere around the photo
+    dialog.addEventListener('click', function(e) {
+      if (e.target !== photo && !e.target.closest('p')) dialog.close();
+    });
+
+    // Otherwise the next photo would briefly show this one
+    dialog.addEventListener('close', function() {
+      if (!dialog.open) photo.removeAttribute('src');
+    });
+  })(document);
+</script>

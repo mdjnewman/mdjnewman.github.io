@@ -1,18 +1,19 @@
 {%- comment -%}
-  An image that links to its full-size original. Jekyll makes the smaller sizes
-  when it builds the site, using the "figure" preset in _data/picture.yml.
+  An image that opens in a lightbox, and links to its full-size original. Jekyll
+  makes the smaller sizes when it builds the site, using the "figure" and
+  "lightbox" presets in _data/picture.yml.
 
   src      Path to the image, starting with /public/images/. Can also be a URL.
   alt      Describes the image for people who can't see it. Defaults to the caption.
   caption  Optional text to show below the image. Can contain HTML.
 {%- endcomment -%}
 {%- assign alt = include.alt | default: include.caption | strip_html | strip_newlines | strip | escape_once -%}
+{%- assign path = include.src | remove_first: '/' -%}
 <figure>
-  <a href="{{ include.src | relative_url }}">
+  <a href="{{ include.src | relative_url }}" data-lightbox="{% if include.src contains '://' %}{{ include.src }}{% else %}{% picture lightbox "{{ path }}" %}{% endif %}">
     {%- if include.src contains '://' -%}
       <img src="{{ include.src }}" alt="{{ alt }}" loading="lazy" decoding="async">
     {%- else -%}
-      {%- assign path = include.src | remove_first: '/' -%}
       {%- picture figure "{{ path }}" --alt {{ alt }} -%}
     {%- endif -%}
   </a>

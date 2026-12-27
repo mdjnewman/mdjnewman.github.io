@@ -19,6 +19,12 @@ Add photos at full size, and Jekyll makes the smaller versions:
 {% include figure.html src="/public/images/2018/05/dc/capitol.jpg" alt="What the photo shows" %}
 ```
 
+To open a photo from a link in a sentence, without showing it on the page:
+
+```liquid
+{% include photo-link.html src="/public/images/2016/07/sword-belt.jpg" text="a swordbelt" alt="What the photo shows" %}
+```
+
 Encode videos like this, which also removes the sound and metadata, and save a frame as the poster:
 
 ```sh
