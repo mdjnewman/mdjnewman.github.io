@@ -9,7 +9,8 @@ I know RSS feeds aren't so hip these days, but I love them ([and RSS is
 undead](https://techcrunch.com/2018/04/07/rss-is-undead/)).
 
 The following Atom feeds can be imported into an aggregator such as
-[Feedly](https://feedly.com/).
+[Feedly](https://feedly.com/). Each one has
+the ten newest posts.
 
 <ul>
   <li>
