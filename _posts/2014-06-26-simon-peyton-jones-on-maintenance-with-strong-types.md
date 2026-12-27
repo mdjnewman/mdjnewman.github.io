@@ -12,4 +12,4 @@ Simon Peyton Jones, speaking on [Functional Geekery Episode 11][1].
 
 The part about GHC is anecdotal evidence, to be sure, but it makes the point nicely.
 
- [1]: http://www.functionalgeekery.com/episode-11-simon-peyton-jones/ "Functional Geekery Episode 11 – Simon Peyton Jones"
+ [1]: https://web.archive.org/web/20140721184137/http://www.functionalgeekery.com/episode-11-simon-peyton-jones/ "Functional Geekery Episode 11 – Simon Peyton Jones"

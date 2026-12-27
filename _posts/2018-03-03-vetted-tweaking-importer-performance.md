@@ -228,13 +228,12 @@ enough for now!
 [o-of-m]: https://en.wikipedia.org/wiki/Order_of_magnitude
 [prem-optimisation]: http://wiki.c2.com/?PrematureOptimization
 [visualvm]: https://visualvm.github.io/
-[axon]: http://www.axonframework.org/
+[axon]: https://www.axoniq.io/axon-framework
 [simplecommandbus]: https://github.com/AxonFramework/AxonFramework/blob/fd88dfe/messaging/src/main/java/org/axonframework/commandhandling/SimpleCommandBus.java
 [asynchronouscommandbus]: https://github.com/AxonFramework/AxonFramework/blob/fd88dfe/messaging/src/main/java/org/axonframework/commandhandling/AsynchronousCommandBus.java
-[different-serializer-for-events]: https://docs.axonframework.org/part4/performance-tuning.html#different-serializer-for-events
+[different-serializer-for-events]: https://docs.axoniq.io/axon-framework-reference/4.11/serialization/
 [jackson]: https://github.com/FasterXML/jackson
 
 [psql-lo]: https://www.postgresql.org/docs/10/static/largeobjects.html
-[axon-postgresql-without-toast]: https://blog.trifork.com/2017/10/09/axon-postgresql-without-toast/
 [postgres-plus-axon]: https://groups.google.com/forum/#!msg/axonframework/PfzLa3hBR0Y/nsie2H8kPP8J
-[jpa-lob-issue]: https://github.com/AxonFramework/AxonFramework/issues/445
+[jpa-lob-issue]: https://github.com/AxonIQ/AxonFramework/issues/445

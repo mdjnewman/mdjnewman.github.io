@@ -81,5 +81,5 @@ that's ever required.
 
 Look out for a post on this in the near future.
 
-[unphat]: https://blog.bradfieldcs.com/you-are-not-google-84912cf44afb
+[unphat]: https://web.archive.org/web/20170608012051/https://blog.bradfieldcs.com/you-are-not-google-84912cf44afb
 [heuristics-talk]: https://www.youtube.com/watch?v=fWCt5KWfTuo

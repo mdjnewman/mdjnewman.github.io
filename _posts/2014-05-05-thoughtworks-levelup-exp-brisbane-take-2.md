@@ -67,7 +67,7 @@ Claudia’s boss basically said you’re here to work, not think, and there are 
 
 [Sarbashrestha Panda][17] has been a consultant for 5-6 years, working as an analyst and project manager on many projects. There are many types of consulting, from technical to business strategy. Technical consulting still has a strong focus on the business needs, no matter what area you’re in you are helping solve a problem the business is having. As Panda explained it, the role of the consultant is to always ask the difficult questions and have the difficult conversations. You want to make a problem visible, make people think and help to implement solutions. As a consultant, your knowledge should drive change.
 
-{% include figure.html src="/public/images/2014/05/rhino-painting.jpg" alt="Rhinoceros painting" caption='Most problems are people problems - recognise that everyone has a different perspective (<a href="http://alligator-sunglasses.com/post/8929519267/poor-rhinoceros" title="Poor rhinoceros">source</a>)' %}
+{% include figure.html src="/public/images/2014/05/rhino-painting.jpg" alt="Rhinoceros painting" caption='Most problems are people problems - recognise that everyone has a different perspective (<a href="https://web.archive.org/web/20150213182821/http://alligator-sunglasses.com/post/8929519267/poor-rhinoceros" title="Poor rhinoceros">source</a>)' %}
 
 If you’re working as a consultant, embrace the opportunity to work on many different projects – you can’t develop a broad skill set without experience. You can be a consultant in any language with any technology, and after a few years should develop the skills to become a consultant for a specific domain. Don’t let yourself get cornered into a specific technology – technologies change far too fast.
 
@@ -133,8 +133,8 @@ The second LevelUp EXP event in Brisbane was eye-opening, and I think the attend
 
  [2]: https://www.thoughtworks.com/en-au/about-us/events/level-up "LevelUp"
  [3]: https://twitter.com/markryall "Mark Ryall (markryall) on Twitter"
- [4]: http://docs.seleniumhq.org/projects/webdriver/ "Selenium WebDriver"
- [5]: http://www.specflow.org/ "Specflow - Cucumber for .NET"
+ [4]: https://www.selenium.dev/documentation/webdriver/ "Selenium WebDriver"
+ [5]: https://web.archive.org/web/20140515020934/http://www.specflow.org "Specflow - Cucumber for .NET"
  [6]: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA "ARIA - Accessibility | MDN"
  [7]: http://www.hanselminutes.com/413/im-a-blind-software-technician-ask-me-anything-with-katherine-moss "I'm a Blind Software Technician - Ask Me Anything! with Katherine Moss"
  [8]: https://www.google.com.au/search?q=agile+lego+game "agile lego game - Google"
@@ -142,9 +142,9 @@ The second LevelUp EXP event in Brisbane was eye-opening, and I think the attend
  [10]: http://agilemanifesto.org/ "Manifesto for Agile Software Development"
  [13]: https://en.wikipedia.org/wiki/Wicked_problem "Wicked problem - Wikipedia"
  [14]: https://twitter.com/hugo_firth "Hugo (hugo_firth) on Twitter"
- [15]: http://www.meetup.com/Brisbane-Functional-Programming-Group/ "Brisbane Functional Programming Group (BFPG) (Brisbane)"
+ [15]: https://web.archive.org/web/20131020142703/http://www.meetup.com/Brisbane-Functional-Programming-Group "Brisbane Functional Programming Group (BFPG) (Brisbane)"
  [16]: https://twitter.com/claudia_onfire "claudia ferreira (claudia_onfire) on Twitter"
- [17]: http://vizualize.me/panda#.U2bXgfmSzOM "vizualize.me - Sarbashrestha Panda"
+ [17]: https://web.archive.org/web/20150216054822/http://vizualize.me/panda "vizualize.me - Sarbashrestha Panda"
  [20]: http://www.thoughtworks.com/clients/woolworths "Woolworths | ThoughtWorks"
  [21]: http://www.joelonsoftware.com/articles/UsabilityTestingwithMorae.html "Usability Testing with Morae by Joel Spolsky"
  [22]: http://arialdomartini.wordpress.com/2012/07/20/you-wont-believe-how-old-tdd-is/ "You won’t believe how old TDD is"

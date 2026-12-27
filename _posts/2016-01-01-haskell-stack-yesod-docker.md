@@ -98,7 +98,7 @@ sudo iptables -t filter -A DOCKER -d 172.17.0.0/16 -i docker0 -j ACCEPT
 
 Adding the vagrant user to dockerroot comes with all the usual security issues,
 but I'm not too worried about that here. There are some other suggestions in
-the [stack documentation](http://docs.haskellstack.org/en/stable/docker_integration.html#docker)
+the [stack documentation](https://docs.haskellstack.org/en/stable/topics/docker_integration/)
 for how to handle this.
 
 ### Running the build
@@ -122,7 +122,7 @@ for building the whole of Stackage, whereas stack-run is more trimmed down.
 
 Running `stack build` kicked off the build in the Docker container, which
 completed successfully as all required dependencies (e.g. libpq and pg_config)
-were already in the image. Thanks to [FP Complete](https://www.fpcomplete.com/)
+were already in the image. Thanks to [FP Complete](https://web.archive.org/web/20160117225820/https://www.fpcomplete.com/)
 for setting up these Docker containers for everyone to use!
 
 ### Packaging Docker image

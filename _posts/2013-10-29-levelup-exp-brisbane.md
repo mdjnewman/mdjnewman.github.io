@@ -107,7 +107,7 @@ The day covered a range of topics and gave me a lot to think about. One point th
 
 Thanks again to ThoughtWorks for running this mini-conference – you’ve done a great job of inspiring this IT undergrad! More about ThoughtWorks LevelUp can be found on Twitter ([@TW_LevelUp][15]) and [Facebook][16].
 
- [1]: http://levelup.thoughtworks.com/brisbane/ "ThoughtWorks LevelUp EXP Brisbane"
+ [1]: https://web.archive.org/web/20131101234951/http://levelup.thoughtworks.com/brisbane/ "ThoughtWorks LevelUp EXP Brisbane"
  [2]: https://twitter.com/benmelb "Ben Melbourne (benmelb) on Twitter"
  [3]: https://twitter.com/jms_ "James Ottaway (jms_) on Twitter"
  [4]: http://www.reactiveui.net/ "ReactiveUI"
@@ -115,11 +115,11 @@ Thanks again to ThoughtWorks for running this mini-conference – you’ve done 
  [7]: http://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs "Maslow's hierarchy of needs"
  [8]: https://twitter.com/ChadRenando "Chad Renando (ChadRenando) on Twitter"
  [9]: https://en.wikipedia.org/wiki/Values_in_Action_Inventory_of_Strengths "Values in Action Inventory of Strengths - Wikipedia"
- [10]: http://yowconference.com.au "YOW! | Australian Developer Conference"
- [11]: http://yowaustralia.com.au/general/yownights.html "YOW! Nights"
- [12]: http://www.meetup.com/Brisbane-Functional-Programming-Group/ "BFPG"
- [13]: http://www.meetup.com/Brisbane-GPU-Users/ "Brisbane GPU Users (Brisbane ) - Meetup"
- [14]: http://www.rivercitylabs.net/ "River City Labs"
+ [10]: https://web.archive.org/web/20131016074739/http://yowconference.com.au/ "YOW! | Australian Developer Conference"
+ [11]: https://web.archive.org/web/20130815113648/http://yowaustralia.com.au/general/yownights.html "YOW! Nights"
+ [12]: https://web.archive.org/web/20131020142703/http://www.meetup.com/Brisbane-Functional-Programming-Group "BFPG"
+ [13]: https://web.archive.org/web/20131030150042/http://www.meetup.com/Brisbane-GPU-Users/ "Brisbane GPU Users (Brisbane ) - Meetup"
+ [14]: https://web.archive.org/web/20131109010133/http://www.rivercitylabs.net/ "River City Labs"
  [15]: https://twitter.com/TW_LevelUp "LevelUp on Twitter"
  [16]: https://www.facebook.com/ThoughtworksLevelUp "ThoughtWorks Level Up"
  [17]: https://twitter.com/catherist "Cathie Hagen (catherist) on Twitter"

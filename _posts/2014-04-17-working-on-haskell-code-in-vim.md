@@ -32,5 +32,5 @@ to your .vimrc.
  [1]: https://github.com/bitc/hdevtools "hdevtools on GitHub"
  [2]: https://github.com/bitc/vim-hdevtools "vim-hdevtools on GitHub"
  [3]: https://github.com/scrooloose/syntastic "syntastic on GitHub"
- [4]: http://lpaste.net/94999 "vim config for hdevtools and cabal sandboxes"
+ [4]: https://web.archive.org/web/20150214094734/http://lpaste.net/94999 "vim config for hdevtools and cabal sandboxes"
  [5]: http://www.haskell.org/haskellwiki/IRC_channel "View source for IRC channel - HaskellWiki"

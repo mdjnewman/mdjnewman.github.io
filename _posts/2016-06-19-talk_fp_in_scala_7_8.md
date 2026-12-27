@@ -7,7 +7,7 @@ category: Software/Tech
 In May, I presented a talk based on Chapters 7 & 8 of [Functional Programming
 in Scala](https://www.manning.com/books/functional-programming-in-scala) at the
 [Brisbane Functional Programming
-Group](http://www.meetup.com/Brisbane-Functional-Programming-Group/).
+Group](https://web.archive.org/web/20131020142703/http://www.meetup.com/Brisbane-Functional-Programming-Group).
 
 The talk explores the design and implementation of two functional libraries, one for
 parallelism and one for property based testing.

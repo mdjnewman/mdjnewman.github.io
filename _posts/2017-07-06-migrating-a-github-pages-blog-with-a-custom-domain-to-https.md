@@ -62,7 +62,7 @@ CloudFront to rewrite requests so that the request to GitHub was using
 `mdjnewman.github.io`, then we'd get HTTPS all the way to GitHub servers.
 
 CloudFlare does support
-[rewriting HTTP Host headers](https://support.cloudflare.com/hc/en-us/articles/206652947-Using-Page-Rules-to-Re-Write-Host-Headers)
+[rewriting HTTP Host headers](https://web.archive.org/web/20170814233215/https://support.cloudflare.com/hc/en-us/articles/206652947-Using-Page-Rules-to-Re-Write-Host-Headers)
 , but it's an enterprise feature.
 
 I could switch to using [CloudFront](https://aws.amazon.com/cloudfront/) with

@@ -56,4 +56,4 @@ Sunset at the [The Bass Harbor Head Lighthouse][lighthouse] was a great finish t
 [alltrails-cadillac-mtn]: https://www.alltrails.com/trail/us/maine/cadillac-mountain-south-ridge-trail
 [alltrails-murray-young]: https://www.alltrails.com/trail/us/maine/a-murray-young-path-via-canon-brook-and-dorr-south-ridge-trail
 [alltrails-beehive]: https://www.alltrails.com/trail/us/maine/the-beehive-loop-trail
-[lighthouse]: https://acadiamagic.com/BassHarborLight.html
+[lighthouse]: https://web.archive.org/web/20180824131733/https://acadiamagic.com/BassHarborLight.html

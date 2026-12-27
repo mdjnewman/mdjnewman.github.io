@@ -31,4 +31,4 @@ should get it working again for you.
 
 [1]: http://www.transmissionbt.com/ "Transmission"
 [2]: https://bugs.launchpad.net/ubuntu/+source/gnutls26/+bug/937537 "libgnutls26 2.12.14 breaks SSL tracker support in Transmission"
-[3]: http://packages.debian.org/wheezy/libgnutls26
+[3]: https://web.archive.org/web/20120501163926/http://packages.debian.org/wheezy/libgnutls26

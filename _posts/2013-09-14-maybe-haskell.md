@@ -24,7 +24,7 @@ my university ([COMP1024][4]), which isn’t available to most dual degree stude
 
 <a name="f1"></a>1. I know this isn’t ‘true’, in-place, high performance quick sort, but in how many other languages can you write a readable, generic sorting algorithm in 6 lines of code?
 
- [1]: http://learnyouahaskell.com/ "Learn You a Haskell"
+ [1]: https://learnyouahaskell.github.io/ "Learn You a Haskell"
  [2]: http://channel9.msdn.com/Series/C9-Lectures-Erik-Meijer-Functional-Programming-Fundamentals "Erik Meijer - Functional Programming Fundamentals"
- [3]: http://learnyouahaskell.com/recursion#quick-sort "Learn You a Haskell - Recursion"
+ [3]: https://learnyouahaskell.github.io/recursion.html#quick-sort "Learn You a Haskell - Recursion"
  [4]: http://www.uq.edu.au/study/course.html?course_code=COMP1024 "Conceptual Foundations of Computer Programming (COMP1024)"
