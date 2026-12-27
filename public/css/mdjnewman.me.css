@@ -21,6 +21,22 @@ pre {
   height: 100%;
 }
 
+/* Strava's own snippet needs a script to set the height. The content's height
+   follows its width, so calculate it instead (83% of the width, plus the text). */
+.strava-embed {
+  container-type: inline-size;
+}
+
+.strava-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 554px;
+  height: 670px; /* For browsers without container query units */
+  height: calc(min(100cqw, 554px) * .83 + 206px);
+  margin: 0 auto;
+  border: 0;
+}
+
 video {
   margin: 0 auto 1rem auto;
   border-radius: 5px;
