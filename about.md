@@ -32,5 +32,5 @@ migration route.
 
 ## Contact
 
-Feel free to [email me](https://mailhide.io/e/ojxzdz0H) or reach me on
+Feel free to [email me](mailto:site-k7q2@mdjnewman.me) or reach me on
 [LinkedIn](https://www.linkedin.com/in/mdjnewman/).
