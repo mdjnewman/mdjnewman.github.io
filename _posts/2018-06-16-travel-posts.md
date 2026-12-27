@@ -1,5 +1,5 @@
 ---
-title: Travel posts
+title: Adding travel photos to a Jekyll blog
 layout: post
 category: Software/Tech
 social_image: /public/images/social-card.png
