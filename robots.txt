@@ -1,1 +1,4 @@
-User-agent: * Disallow: /mdjnewman.github.io-staging/
+User-agent: *
+Disallow: /mdjnewman.github.io-staging/
+
+Sitemap: https://mdjnewman.me/sitemap.xml

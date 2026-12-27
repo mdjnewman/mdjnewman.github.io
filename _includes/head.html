@@ -4,15 +4,9 @@
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
 
   <!-- Enable responsiveness on mobile devices-->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>
-    {% if page.title == "Home" %}
-      {{ site.title }} &middot; {{ site.tagline }}
-    {% else %}
-      {{ page.title }} &middot; {{ site.title }}
-    {% endif %}
-  </title>
+  {% seo %}
 
   <!-- CSS -->
   <link rel="stylesheet" href="{{ "/public/css/poole.css" | relative_url }}">
@@ -22,9 +16,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
 
   <!-- Icons -->
+  <link rel="icon" href="{{ "/favicon.ico" | relative_url }}" sizes="32x32">
+  <link rel="icon" href="{{ "/public/images/icons/favicon.svg" | relative_url }}" type="image/svg+xml">
 
-  <!-- RSS -->
-  <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ "/feed" | relative_url }}" />
+  <!-- Feed -->
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ "/feed/" | relative_url }}">
 
   {% if jekyll.environment == "production" %}
   <!-- Google tag (gtag.js) -->
@@ -38,6 +34,5 @@
   </script>
   {% endif %}
 
-  <script src="https://polyfill.io/v2/polyfill.min.js?features=IntersectionObserver"></script>
   <script src="https://cdn.jsdelivr.net/npm/lozad@1.4.0/dist/lozad.min.js" integrity="sha256-TMOFjIfo0l/RCQrl6kcyonBbAEgnFJfXlgC3z7SXKzM=" crossorigin="anonymous"></script>
 </head>

@@ -1,5 +1,6 @@
 ---
 title: All posts
+description: Every post on this site, covering software development and travel.
 permalink: /all-posts/
 layout: page
 ---

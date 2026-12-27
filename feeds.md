@@ -1,5 +1,6 @@
 ---
 title: RSS/Atom Feeds
+description: Atom feeds for all posts, software posts or travel posts.
 permalink: /feeds/
 layout: page
 ---

@@ -7,6 +7,7 @@ permalink:           /:year/:month/:title/
 # Setup
 title:               Matt Newman
 tagline:             ''
+url:                 https://mdjnewman.me
 description:         'Personal website & blog for a developer currently living in Chicago (previously Brisbane, Australia).'
 paginate:            5
 
@@ -15,10 +16,11 @@ author:
   name:              Matt Newman
   url:               https://mdjnewman.me
 
-exclude: [".editorconfig", ".gitignore", "CNAME", "Gemfile", "Gemfile.lock", "README.md", "vendor"]
+exclude: [".editorconfig", ".gitignore", "CNAME", "Gemfile", "Gemfile.lock", "README.md", "dev.sh", "vendor"]
 include: [".well-known"]
 
 plugins:
+  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
   - jekyll-paginate

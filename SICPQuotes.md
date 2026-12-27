@@ -1,5 +1,6 @@
 ---
 title: SICP Quotes
+description: Quotes from Structure and Interpretation of Computer Programs, by Abelson and Sussman.
 permalink: /SICPQuotes/
 layout: page
 ---

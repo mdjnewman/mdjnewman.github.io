@@ -1,5 +1,6 @@
 ---
 title: About
+description: About Matt Newman, a software developer based in Chicago, and how to get in touch.
 permalink: /about/
 redirect_from:
  - /contact/
