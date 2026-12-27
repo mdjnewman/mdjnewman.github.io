@@ -130,7 +130,8 @@ video {
 .content p a,
 .content li a,
 .content blockquote a,
-.content figcaption a {
+.content figcaption a,
+.content .related h2 a {
   text-decoration: underline;
 }
 

@@ -31,6 +31,7 @@ Highway](https://en.wikipedia.org/wiki/Overseas_Highway) from my hotel to Key We
 
 <div class='embed-container'>
   <iframe
+    loading="lazy"
     title="Map: driving route from Miami to Key West"
     src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyD6cA8LWv7uQJ1xjY-0JRY5EUZmYQ4c5tM&origin=Sonesta+Coconut+Grove,+Miami&destination=Southernmost+Point+of+the+Continental+US+Key+West" allowfullscreen>
   </iframe>

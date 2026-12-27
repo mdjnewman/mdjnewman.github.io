@@ -15,6 +15,7 @@ Springs on the way back to Denver.
 
 <div class='embed-container'>
   <iframe
+    loading="lazy"
     title="Map: Colorado and Utah road trip route"
     src="https://www.google.com/maps/d/embed?mid=1XJPhd8-ZP3TWR_VysoSY3jKWchkrHLMT"
     width="640"

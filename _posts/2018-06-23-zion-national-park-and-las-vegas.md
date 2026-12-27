@@ -37,6 +37,7 @@ opportunity to walk the Pa'rus Trail to the second bus stop.
 
 <div class='embed-container'>
   <iframe
+    loading="lazy"
     title="Map: walking route"
     frameborder='0'
     allowfullscreen
