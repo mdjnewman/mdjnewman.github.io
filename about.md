@@ -25,10 +25,10 @@ woodland on Chicago's northwest side. I help with its restoration, which
 involves a lot of invasive plants and the occasional misbehaving water pump. It
 has also got me into native plants, urban trees and maps.
 
-I take photos, mostly of nature. Dunning Read has no grand vistas, so I'm
-learning to look for smaller scenes, and to document how the place changes as
-it's restored. I'm also a birder, which is easy to justify in a city on a major
-migration route.
+I [take photos](https://portfolio.mdjnewman.me/), mostly of nature. Dunning
+Read has no grand vistas, so I'm learning to look for smaller scenes, and to
+document how the place changes as it's restored. I'm also a birder, which
+is easy to justify in a city on a major migration route.
 
 ## Contact
 
