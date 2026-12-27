@@ -1,0 +1,16 @@
+{%- comment -%}
+  A post's title, date, section and excerpt, for lists of posts.
+  The excerpt is the first paragraph, unless the post sets `excerpt` itself.
+
+  post     The post to show
+  heading  The heading level for the title, such as h2
+{%- endcomment -%}
+{%- assign section = site.pages | where: "layout", "section" | where: "category", include.post.category | first -%}
+<article class="post-summary">
+  <{{ include.heading }} class="post-title"><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></{{ include.heading }}>
+  <p class="post-meta">
+    <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %b %Y" }}</time>
+    {%- if section %} in <a href="{{ section.url | relative_url }}">{{ section.title }}</a>{% endif %}
+  </p>
+  <p>{{ include.post.excerpt | strip_html | normalize_whitespace | truncatewords: 50 }}</p>
+</article>

@@ -2,6 +2,10 @@
 title: Vetted - importing data into an event sourced system
 layout: post
 category: Software/Tech
+excerpt: >-
+  A task I'm going to have to tackle sooner or later is importing data from the
+  existing Access database. As I'm going to try my hand at event sourcing, this raises
+  an interesting question.
 ---
 
 *See [Vetted - a new project][vetted-a-new-hope] for some background.*

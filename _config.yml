@@ -6,7 +6,7 @@ permalink:           /:year/:month/:title/
 
 # Setup
 title:               Matt Newman
-tagline:             ''
+tagline:             Software and travel
 url:                 https://mdjnewman.me
 description:         'Personal website & blog for a developer currently living in Chicago (previously Brisbane, Australia).'
 paginate:            5

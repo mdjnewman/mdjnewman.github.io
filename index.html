@@ -1,38 +1,39 @@
 ---
 layout: default
-title: Blog
 ---
 
-<div class="posts">
-  {% for post in paginator.posts %}
-  <div class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url | relative_url }}">
-        {{ post.title }}
-      </a>
-    </h1>
-
-    <span class="post-date">{{ post.date | date_to_string }}</span>
-
-    {{ post.content }}
-  </div>
-  {% endfor %}
+{% if paginator.page == 1 %}
+<div class="intro">
+  <h1>Hi, I’m Matt</h1>
+  <p>
+    I’m a software developer. I write about <a href="{{ "/writing/" | relative_url }}">software</a>,
+    and about <a href="{{ "/travel/" | relative_url }}">places I’ve travelled to</a>.
+    There’s a little more on the <a href="{{ "/about/" | relative_url }}">about page</a>.
+  </p>
 </div>
 
-<div class="pagination">
+<h2>Latest posts</h2>
+{% assign heading = "h3" %}
+{% else %}
+<h1>Posts, page {{ paginator.page }} of {{ paginator.total_pages }}</h1>
+{% assign heading = "h2" %}
+{% endif %}
+
+{% for post in paginator.posts %}
+{% include post-summary.html post=post heading=heading %}
+{% endfor %}
+
+<nav class="pagination" aria-label="Pages of posts">
   {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ paginator.next_page | prepend:"/page" | relative_url }}">Older</a>
+    <a class="pagination-item older" href="{{ paginator.next_page | prepend: "/page" | append: "/" | relative_url }}">Older</a>
   {% else %}
     <span class="pagination-item older">Older</span>
   {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ "/" | relative_url }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ paginator.previous_page | prepend:"/page" | relative_url }}">Newer</a>
-    {% endif %}
+  {% if paginator.previous_page == 1 %}
+    <a class="pagination-item newer" href="{{ "/" | relative_url }}">Newer</a>
+  {% elsif paginator.previous_page %}
+    <a class="pagination-item newer" href="{{ paginator.previous_page | prepend: "/page" | append: "/" | relative_url }}">Newer</a>
   {% else %}
     <span class="pagination-item newer">Newer</span>
   {% endif %}
-</div>
-
+</nav>

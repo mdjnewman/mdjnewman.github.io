@@ -2,6 +2,10 @@
 title: Vetted - choosing an appropriate license
 layout: post
 category: Software/Tech
+excerpt: >-
+  I'm hoping to start pushing some code soon. Before I do, it's a good opportunity to
+  do some reading into a topic that I am more ignorant of than I should be: software
+  licensing. The following is what I've learnt so far.
 ---
 
 *See [Vetted - a new project][vetted-a-new-hope] for some background.*

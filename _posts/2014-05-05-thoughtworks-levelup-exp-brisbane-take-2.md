@@ -2,6 +2,10 @@
 title: 'ThoughtWorks LevelUp EXP Brisbane – Take 2'
 layout: post
 category: Software/Tech
+excerpt: >-
+  ThoughtWorks ran another great express LevelUp event on Saturday at their Brisbane
+  office. LevelUp events aim to help students bridge the gap between university and
+  their first full-time job.
 ---
 
 {% include figure.html src="/public/images/2014/05/ThoughtWorks-LevelUp-EXP-Brisbane-May-2014.jpg" alt="Group photo of about 30 LevelUp attendees wearing name tags" caption="LevelUp EXP Brisbane Attendees (thanks Alexandra Tran for the photo!)" %}

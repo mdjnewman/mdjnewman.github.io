@@ -2,6 +2,10 @@
 title: Denver and the Rocky Mountains
 layout: post
 category: Travel
+excerpt: >-
+  Last week I went to Explore DDD (which I would highly recommend) in Denver on
+  Thursday and Friday, joined a tour to the Rocky Mountains on Saturday, and explored
+  Denver on Sunday.
 ---
 
 {% include figure.html src="/public/images/2017/09/20170923_152855.jpg" alt="Aspen trees in the Rocky Mountains" %}

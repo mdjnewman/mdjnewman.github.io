@@ -2,6 +2,10 @@
 title: Haskell stack, Yesod and Docker
 layout: post
 category: Software/Tech
+excerpt: >-
+  Over the break I've been working on a web app to replace a fairly old MS Access
+  Database that I built for my Dad to use in 2009. This seemed like a good chance to
+  try out Yesod, a web framework for Haskell.
 ---
 
 ## The why
