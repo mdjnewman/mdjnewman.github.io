@@ -21,23 +21,21 @@ the North Atlantic seaboard (though it's still not very high at 466 meters).
 
 The weather wasn't great to start, but the views were still worth the effort.
 
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-1.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-2.jpg" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-1.jpg" alt="Bare granite and dark trees under heavy grey cloud" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-2.jpg" alt="Pine trees and hills below a stormy sky, with the ocean in the distance" %}
 
 Some pretty strong winds had the clouds blown away in no time!
 
-<video style="max-width: 100%; display: block;" autoplay loop muted>
-  <source src="{{ "/public/images/2018/10/acadia/cadillac-3.webm" | relative_url }}" type="video/webm; codecs=vp9">
-</video>
+{% include video.html src="/public/images/2018/10/acadia/cadillac-3.webm" alt="Me on top of Cadillac Mountain in strong wind, with clouds moving quickly behind" width="853" height="480" %}
 
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-4.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-5.jpg" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-4.jpg" alt="View from Cadillac Mountain over autumn forest to a sunlit ocean" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-5.jpg" alt="Panorama from Cadillac Mountain under a clearing blue sky" %}
 
 The last part of the loop went down part of the [A. Murray Young
 Path][alltrails-murray-young] which had amazing fall colours on display.
 
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-6.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/cadillac-7.jpg" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-6.jpg" alt="Red, orange and yellow autumn leaves against a blue sky" %}
+{% include figure.html src="/public/images/2018/10/acadia/cadillac-7.jpg" alt="Looking up through red and yellow autumn leaves" %}
 
 The second hike for the day was [The Beehive Loop Trail][alltrails-beehive],
 plus a little of the Champlain North Ridge Trail.
@@ -46,14 +44,14 @@ plus a little of the Champlain North Ridge Trail.
 
 The clouds had been well and truly blown away by this point!
 
-{% include figure.html src="/public/images/2018/10/acadia/beehive-1.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/beehive-2.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/beehive-3.jpg" %}
-{% include figure.html src="/public/images/2018/10/acadia/beehive-4.jpg" %}
+{% include figure.html src="/public/images/2018/10/acadia/beehive-1.jpg" alt="Yellow warning sign saying the Beehive trail is a nearly vertical route with iron rungs" %}
+{% include figure.html src="/public/images/2018/10/acadia/beehive-2.jpg" alt="Autumn forest leading down to a beach and the ocean" %}
+{% include figure.html src="/public/images/2018/10/acadia/beehive-3.jpg" alt="Dark blue lake with driftwood along the shore" %}
+{% include figure.html src="/public/images/2018/10/acadia/beehive-4.jpg" alt="Lake and wooded hills beside the ocean, seen from above" %}
 
 Sunset at the [The Bass Harbor Head Lighthouse][lighthouse] was a great finish to the day.
 
-{% include figure.html src="/public/images/2018/10/acadia/sunset-1.jpg" %}
+{% include figure.html src="/public/images/2018/10/acadia/sunset-1.jpg" alt="Sun setting over the ocean near Bass Harbor" %}
 
 [alltrails-cadillac-mtn]: https://www.alltrails.com/trail/us/maine/cadillac-mountain-south-ridge-trail
 [alltrails-murray-young]: https://www.alltrails.com/trail/us/maine/a-murray-young-path-via-canon-brook-and-dorr-south-ridge-trail

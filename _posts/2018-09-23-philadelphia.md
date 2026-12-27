@@ -20,7 +20,7 @@ Strava](https://www.strava.com/activities/1858425404)) came to 18.5 km, and the
 walk downtown came to roughly another 12 km, so I definitely got my steps in
 for the day! Here's the route I took through the city centre:
 
-{% include figure.html src="/public/images/2018/09/philly/downtown-route.png" %}
+{% include figure.html src="/public/images/2018/09/philly/downtown-route.png" alt="Map of a walking route through central Philadelphia" %}
 
 That took me past [Boathouse
 Row](https://www.visitphilly.com/things-to-do/attractions/boathouse-row/),
@@ -47,7 +47,7 @@ I've done some reading about it since. The history of the sculpture is here
 contentions with one local calling it ["a monument to
 ignorance"](https://hiddencityphila.org/2013/01/a-monument-to-ignorance/).
 
-{% include figure.html src="/public/images/2018/09/philly/tedyuscung.jpg" %}
+{% include figure.html src="/public/images/2018/09/philly/tedyuscung.jpg" alt="Stone statue of a crouching Native American man shading his eyes with one hand" %}
 
 Eastern State Penitentiary
 --------------------------
@@ -68,9 +68,9 @@ around a decade and fell to ruin. It was 'stabilised' before opening to the
 public as a museum in 1994, but large parts of the prison are as they were
 after the period of abandonment:
 
-{% include figure.html src="/public/images/2018/09/philly/20180922_115959.jpg" %}
-{% include figure.html src="/public/images/2018/09/philly/20180922_121211.jpg" %}
-{% include figure.html src="/public/images/2018/09/philly/20180922_124950.jpg" %}
+{% include figure.html src="/public/images/2018/09/philly/20180922_115959.jpg" alt="Derelict prison cell block with a skylight, wooden stairs and debris on the floor" %}
+{% include figure.html src="/public/images/2018/09/philly/20180922_121211.jpg" alt="Ruined prison cell with peeling walls and rubble on the floor" %}
+{% include figure.html src="/public/images/2018/09/philly/20180922_124950.jpg" alt="Red barber's chair in a crumbling prison cell, lit by a skylight" %}
 
 There was also an exhibit at the end of the tour about prisons today and mass
 incarceration, which was pretty sobering.

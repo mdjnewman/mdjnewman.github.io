@@ -1,14 +1,22 @@
-{% capture full_url %}{{ include.src | relative_url }}{% endcapture %}
+{%- comment -%}
+  An image that links to its full-size original. Jekyll makes the smaller sizes
+  when it builds the site, using the "figure" preset in _data/picture.yml.
+
+  src      Path to the image, starting with /public/images/. Can also be a URL.
+  alt      Describes the image for people who can't see it. Defaults to the caption.
+  caption  Optional text to show below the image. Can contain HTML.
+{%- endcomment -%}
+{%- assign alt = include.alt | default: include.caption | strip_html | strip_newlines | strip | escape_once -%}
 <figure>
-    <a href="{{ full_url }}">
-        <img
-          class="lozad"
-          data-src="{{ full_url }}"
-          alt="{% if include.alt == blank %}{{ include.caption }}{% else %}{{ include.alt }}{% endif %}" />
-    </a>
-    {% if include.caption != blank %}
-    <figcaption>
-    {{ include.caption }}
-    </figcaption>
-    {% endif %}
+  <a href="{{ include.src | relative_url }}">
+    {%- if include.src contains '://' -%}
+      <img src="{{ include.src }}" alt="{{ alt }}" loading="lazy" decoding="async">
+    {%- else -%}
+      {%- assign path = include.src | remove_first: '/' -%}
+      {%- picture figure "{{ path }}" --alt {{ alt }} -%}
+    {%- endif -%}
+  </a>
+  {%- if include.caption %}
+  <figcaption>{{ include.caption }}</figcaption>
+  {%- endif %}
 </figure>

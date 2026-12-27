@@ -39,7 +39,7 @@ worked, but:
 * performance was poor - loading all the images on one of the travel posts
   using this method resulted in a whole load of extra requests:
 
-{% include figure.html src="/public/images/2018/06/google-drive-iframe-performance.png" %}
+{% include figure.html src="/public/images/2018/06/google-drive-iframe-performance.png" alt="Browser developer tools showing 441 requests, 18.6 MB transferred and a load time of 40.97 seconds" %}
 
 I ended up committing them into the Git repository that backs this static site,
 but that does mean the repo size is going to grow a lot more than it should. As

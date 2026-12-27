@@ -59,9 +59,9 @@ Loop](https://www.alltrails.com/explore/trail/us/colorado/green-mountain-loop).
 The hike had amazing views of the
 [Flatirons](https://en.wikipedia.org/wiki/Flatirons) & Royal Arch:
 
-{% include figure.html src="/public/images/2018/09/hiking/20180907_100708.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180907_105437.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180907_123823.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180907_100708.jpg" alt="The Flatirons, slanted rock slabs above a golden meadow with a wooden fence" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180907_105437.jpg" alt="Royal Arch, a natural stone arch, with hikers underneath" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180907_123823.jpg" alt="Slanted rock slab rising above forest, with plains stretching to the horizon" %}
 
 Rocky Mountain National Park
 ----------------------------
@@ -73,7 +73,7 @@ the earlier post linked above, the weather was a little different this time.
 I was lucky enough to drive past a fairly huge elk chilling very close to the
 road.
 
-{% include figure.html src="/public/images/2018/09/hiking/20180908_071649.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180908_071649.jpg" alt="Large elk with antlers standing beside the road, seen past a car's wing mirror" %}
 
 Most of the hiking I did was in the Bear Lake area, on the [Emerald
 Lake](https://www.alltrails.com/explore/trail/us/colorado/emerald-lake-trail)
@@ -85,19 +85,17 @@ trails.
 
 The mountain lakes & aspens were spectacular:
 
-{% include figure.html src="/public/images/2018/09/hiking/20180908_081514.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180908_084608.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180908_101009.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180908_121445.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180908_081514.jpg" alt="Clear mountain lake surrounded by pine forest" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180908_084608.jpg" alt="Me standing beside a mountain lake below steep rocky cliffs" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180908_101009.jpg" alt="Rocky trail through aspen trees with yellow leaves" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180908_121445.jpg" alt="Clear alpine lake surrounded by jagged peaks" %}
 
 There was a very friendly marmot up near Sky Pond, though he was probably just
 looking for food:
 
 <!-- ffmpeg -i *.mp4 -vcodec libvpx-vp9 -b:v 700K -filter:v scale=-1:480 -threads 4 -an marmot.webm -->
 
-<video style="width: 100%; height: 100%;" autoplay loop muted>
-  <source src="{{ "/public/images/2018/09/hiking/marmot.webm" | relative_url }}" type="video/webm; codecs=vp9">
-</video>
+{% include video.html src="/public/images/2018/09/hiking/marmot.webm" alt="Marmot sitting among rocks near a hiker" width="853" height="480" %}
 
 Arches National Park
 --------------------
@@ -109,7 +107,7 @@ The [Devils
 Garden](https://www.alltrails.com/explore/trail/us/utah/devils-garden-loop-trail-with-7-arches)
 trail was amazing, with the 88 meter Landscape Arch a highlight.
 
-{% include figure.html src="/public/images/2018/09/hiking/20180909_160527.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180909_160527.jpg" alt="Landscape Arch, a long, thin sandstone arch against a blue sky" %}
 
 {% include strava.html id="1831433196" name="Devils Garden" %}
 
@@ -127,10 +125,10 @@ and it was a lightly trafficked trail.
 
 {% include strava.html id="1833122015" name="Chesler Park Loop" %}
 
-{% include figure.html src="/public/images/2018/09/hiking/20180910_085945.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180910_093206.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180910_095407.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180910_103511.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180910_085945.jpg" alt="Red sandstone spires on the horizon beyond pale flat rock" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180910_093206.jpg" alt="Banded red and white sandstone spires above desert scrub" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180910_095407.jpg" alt="Stack of flat stones marking the trail" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180910_103511.jpg" alt="Boulders wedged between rock walls, with sunlight coming through the gap" %}
 
 Mesa Verde National Park
 ------------------------
@@ -144,8 +142,8 @@ I managed to get in early and score a ticket to a guided tour of [Cliff
 Palace](https://en.wikipedia.org/wiki/Cliff_Palace), a dwelling built around
 year 1200.
 
-{% include figure.html src="/public/images/2018/09/hiking/20180911_085132.jpg" %}
-{% include figure.html src="/public/images/2018/09/hiking/20180911_101217.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180911_085132.jpg" alt="Cliff Palace, stone dwellings built beneath a huge rock overhang" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180911_101217.jpg" alt="Stone towers and walls of Cliff Palace seen from below" %}
 
 Other than the Cliff Palace tour, the only hike I did here was [Petroglyph
 Point](https://www.alltrails.com/explore/trail/us/colorado/petroglyph-point-trail),
@@ -153,7 +151,7 @@ which passes a large [petroglyph](https://en.wikipedia.org/wiki/Petroglyph)
 panel. The carvings were likely made around the same time as the cliff
 dwellings were built.
 
-{% include figure.html src="/public/images/2018/09/hiking/20180911_114156.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180911_114156.jpg" alt="Petroglyph panel of figures and spirals carved into a sandstone wall" %}
 
 Great Sand Dunes National Park
 ------------------------------
@@ -164,4 +162,4 @@ wanted to make a stop in the park to see the contrast of sand dunes and
 mountains. In my mind dunes belong in deserts or at the coast, not at 8,200
 feet elevation in the foothills of mountains.
 
-{% include figure.html src="/public/images/2018/09/hiking/20180911_174442.jpg" %}
+{% include figure.html src="/public/images/2018/09/hiking/20180911_174442.jpg" alt="Sand dunes in front of dark mountains at Great Sand Dunes National Park" %}
