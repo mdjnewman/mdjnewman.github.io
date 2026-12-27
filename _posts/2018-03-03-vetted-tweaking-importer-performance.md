@@ -216,7 +216,7 @@ evidenced by the questions on [Google Groups][postgres-plus-axon] and
 dialect used by Hibernate seems to work, and further reduced the runtime to
 around 8 seconds.
 
-# Conclusion
+## Conclusion
 
 Based on my very rough benchmarking, the three changes above have reduced the
 run time of the importer from around 80 seconds to 8 seconds. The code
