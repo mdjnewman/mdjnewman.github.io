@@ -5,10 +5,8 @@ permalink: /all-posts/
 layout: page
 ---
 
-<ul>
-  {% for post in site.posts %}
-  <li>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  </li>
-  {% endfor %}
-</ul>
+Everything on this site, newest first. You can also see just the
+[writing about software]({{ "/writing/" | relative_url }}) or the
+[travel posts]({{ "/travel/" | relative_url }}).
+
+{% include post-list.html posts=site.posts show_section=true %}

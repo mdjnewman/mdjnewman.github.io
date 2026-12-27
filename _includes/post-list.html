@@ -1,0 +1,24 @@
+{%- comment -%}
+  A compact list of posts, grouped by year.
+
+  posts         The posts to list
+  show_section  Set to true to show which section each post is in
+{%- endcomment -%}
+{%- assign years = include.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+{% for year in years %}
+<h2>{{ year.name }}</h2>
+<ul class="post-list">
+  {%- for post in year.items %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time>
+    <span>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      {%- if include.show_section %}
+      {%- assign section = site.pages | where: "layout", "section" | where: "category", post.category | first %}
+      <span class="post-section">{{ section.title }}</span>
+      {%- endif %}
+    </span>
+  </li>
+  {%- endfor %}
+</ul>
+{% endfor %}

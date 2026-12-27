@@ -134,15 +134,6 @@ video {
   text-decoration: underline;
 }
 
-.content .related-posts a {
-  text-decoration: none;
-}
-
-.content .related-posts a:hover,
-.content .related-posts a:focus {
-  text-decoration: underline;
-}
-
 /* Hidden until it receives keyboard focus */
 .skip-link {
   position: fixed;
@@ -272,6 +263,16 @@ video {
 
 .post-list time {
   flex: 0 0 3.5rem;
+  color: #717171;
+}
+
+.post-list-full-dates time {
+  flex-basis: 6rem;
+}
+
+.post-section {
+  margin-left: .25rem;
+  font-size: .8rem;
   color: #717171;
 }
 
