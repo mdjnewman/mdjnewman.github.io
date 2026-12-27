@@ -116,7 +116,7 @@ Regional Preserve in Berkeley. Some select photos:
 [ca]: https://en.wikipedia.org/wiki/California
 [arts-palace]: https://en.wikipedia.org/wiki/Palace_of_Fine_Arts
 [exposition]: https://en.wikipedia.org/wiki/Panama%E2%80%93Pacific_International_Exposition
-[north-beach]: https://goo.gl/maps/o29dQm3W5P22
+[north-beach]: https://www.google.com/maps/place/North+Beach,+San+Francisco,+CA/@37.8047121,-122.4125737,16z/data=!3m1!4b1!4m5!3m4!1s0x808580f0490719ad:0x7fc167504a989706!8m2!3d37.8060543!4d-122.4103305
 [mount-zion-loop]: https://www.alltrails.com/trail/us/california/mount-zion-loop-sturtevant-to-winter-creek-trails
 [jtree]: https://www.nps.gov/jotr/index.htm
 [lost-horse-mine]: https://www.alltrails.com/trail/us/california/lost-horse-mine
