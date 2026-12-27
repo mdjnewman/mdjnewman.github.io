@@ -1,0 +1,29 @@
+{%- comment -%}
+  The preview image shown when a page is shared on social media or in chat.
+
+  It's the first photo on the page, cropped to fit. To use a different one, set
+  `social_image` in the page's front matter to its path, starting with
+  /public/images/. Pages without photos use a card with the site's name.
+{%- endcomment -%}
+{%- assign card = "/public/images/social-card.png" -%}
+{%- assign link = '<a href="/public/images/' -%}
+{%- if page.social_image -%}
+  {%- assign path = page.social_image -%}
+{%- elsif page.content contains link -%}
+  {%- assign path = page.content | split: link | slice: 1 | first | split: '"' | first | prepend: "/public/images/" -%}
+{%- else -%}
+  {%- assign path = card -%}
+{%- endif -%}
+
+{%- comment -%} Describe it with the photo's own alt text {%- endcomment -%}
+{%- assign alt = site.title | append: ": " | append: site.tagline -%}
+{%- assign link = '<a href="' | append: path | append: '"' -%}
+{%- if page.content contains link -%}
+  {%- assign alt = page.content | split: link | slice: 1 | first | split: ' alt="' | slice: 1 | first | split: '"' | first -%}
+{%- endif -%}
+
+{%- assign path = path | remove_first: "/" -%}
+{%- capture url -%}{%- picture social "{{ path }}" -%}{%- endcapture -%}
+<meta property="og:image" content="{{ url | strip | absolute_url }}">
+  <meta property="og:image:alt" content="{{ alt | escape_once }}">
+  <meta name="twitter:image" content="{{ url | strip | absolute_url }}">

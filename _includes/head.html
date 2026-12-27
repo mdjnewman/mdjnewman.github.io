@@ -6,7 +6,10 @@
   <!-- Enable responsiveness on mobile devices-->
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  {% seo %}
+  {% comment %} The plugin only asks for a large preview if it adds the image itself {% endcomment %}
+  {% capture seo %}{% seo %}{% endcapture %}
+  {{ seo | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' }}
+  {% include social-image.html %}
 
   {% comment %}
     Browsers and Cloudflare cache CSS for hours. A new address for each build

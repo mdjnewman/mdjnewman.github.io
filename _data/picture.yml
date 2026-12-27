@@ -19,5 +19,15 @@ presets:
     fallback_width: 640
     fallback_format: webp
 
+  # Used by _includes/social-image.html
+  social:
+    markup: direct_url
+    formats: [jpg]
+    widths: [1200]
+    fallback_width: 1200
+    fallback_format: jpg
+    crop: 1200:630
+    keep: attention
+
 media_queries:
   narrow: 'max-width: 56em'

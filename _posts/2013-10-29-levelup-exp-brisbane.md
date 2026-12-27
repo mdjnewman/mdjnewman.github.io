@@ -2,6 +2,7 @@
 title: ThoughtWorks LevelUp EXP Brisbane
 layout: post
 category: Software/Tech
+social_image: /public/images/social-card.png
 ---
 
 On Saturday I was lucky enough to attend [ThoughtWorks LevelUp EXP][1] at the ThoughtWorks Brisbane office.

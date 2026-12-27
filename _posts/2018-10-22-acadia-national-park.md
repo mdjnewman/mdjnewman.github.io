@@ -2,6 +2,7 @@
 title: Acadia National Park
 layout: post
 category: Travel
+social_image: /public/images/2018/10/acadia/beehive-2.jpg
 ---
 
 My fourth trip in what has turned into a very busy October was to [Acadia

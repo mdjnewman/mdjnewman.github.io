@@ -2,6 +2,7 @@
 title: Travel posts
 layout: post
 category: Software/Tech
+social_image: /public/images/social-card.png
 ---
 
 Sometime in the next couple of days I'm going to publish a bunch of back dated

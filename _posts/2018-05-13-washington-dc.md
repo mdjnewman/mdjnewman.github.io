@@ -2,6 +2,7 @@
 title: Washington DC
 layout: post
 category: Travel
+social_image: /public/images/2018/05/dc/capitol.jpg
 ---
 
 I'm at the airport about to head back to Cinci after a couple of days in the US

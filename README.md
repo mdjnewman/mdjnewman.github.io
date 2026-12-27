@@ -30,6 +30,9 @@ ffmpeg -i clip.webm -frames:v 1 -q:v 4 clip.jpg
 See the comments in `_includes/figure.html` and `_includes/video.html` for all the options.
 Remove location data from photos before committing them.
 
+The first photo in a post is also its preview image when the post is shared. Set
+`social_image` in the post's front matter to use a different one.
+
 ## Deployment
 
 GitHub Actions builds and deploys every push to `main`, using `.github/workflows/build.yml`.
