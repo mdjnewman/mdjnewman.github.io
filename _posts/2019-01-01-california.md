@@ -26,7 +26,6 @@ We rented bikes on Saturday, and rode from [North Beach][north-beach] across
 the Golden Gate Bridge, back to Sutro Heights and through the Presidio on the
 way back. Lots of great views, the photos below don't really do it justice!
 
-{% include figure.html src="/public/images/2019/01/california/20181102-coit-tower.jpg" alt="San Francisco Bay framed by trees, with the Golden Gate Bridge in the distance" %}
 {% include figure.html src="/public/images/2019/01/california/20181103-gg-bridge.jpg" alt="The Golden Gate Bridge seen from the shore" %}
 {% include figure.html src="/public/images/2019/01/california/20181103-gg-bridge-2.jpg" alt="Coastal path leading towards the towers of the Golden Gate Bridge" %}
 {% include figure.html src="/public/images/2019/01/california/20181103-ocean-beach.jpg" alt="Ocean Beach stretching into the distance beside a coastal road" %}
