@@ -308,5 +308,6 @@
 /redirects.json
 /robots.txt
 /sitemap.xml
+/software/
 /travel/
 /writing/

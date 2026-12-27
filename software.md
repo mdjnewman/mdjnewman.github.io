@@ -1,7 +1,9 @@
 ---
-title: Writing
+title: Software
 description: Posts about software development, including functional programming, Haskell, event sourcing and Git.
-permalink: /writing/
+permalink: /software/
+redirect_from:
+- /writing/
 layout: section
 category: Software/Tech
 ---

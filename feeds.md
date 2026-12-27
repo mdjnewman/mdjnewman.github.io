@@ -18,7 +18,7 @@ newest posts.
     <a href="{{ "/feed/" | relative_url }}">All posts</a>
   </li>
   <li>
-    <a href="{{ "/feed/category/software-tech/" | relative_url }}">Software/Tech</a>
+    <a href="{{ "/feed/category/software-tech/" | relative_url }}">Software</a>
   </li>
   <li>
     <a href="{{ "/feed/category/travel/" | relative_url }}">Travel</a>
