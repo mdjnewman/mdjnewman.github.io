@@ -25,3 +25,45 @@ video {
   margin: 0 auto 1rem auto;
   border-radius: 5px;
 }
+
+/* Underline links in text, so they aren't marked only by colour */
+.content p a,
+.content li a,
+.content blockquote a,
+.content figcaption a {
+  text-decoration: underline;
+}
+
+.content .related-posts a {
+  text-decoration: none;
+}
+
+.content .related-posts a:hover,
+.content .related-posts a:focus {
+  text-decoration: underline;
+}
+
+/* Hidden until it receives keyboard focus */
+.skip-link {
+  position: fixed;
+  top: -10rem;
+  left: 1rem;
+  z-index: 20;
+  padding: .5rem 1rem;
+  background-color: #fff;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.sidebar-toggle:focus-visible,
+.sidebar a:focus-visible {
+  outline: 2px solid #2076b2;
+  outline-offset: 2px;
+}
+
+.sidebar a:focus-visible {
+  outline-color: #fff;
+  outline-offset: -2px;
+}

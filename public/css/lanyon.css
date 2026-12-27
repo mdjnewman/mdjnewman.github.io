@@ -136,6 +136,9 @@ h1, h2, h3, h4, h5, h6 {
  * checkbox (no change in URL means no polluted browser history), but this uses
  * `position` for the menu to avoid some potential content reflow issues.
  *
+ * This site replaces the checkbox with a button, so the menu can be used with a
+ * keyboard and is announced by screen readers.
+ *
  * Source: http://css-tricks.com/off-canvas-menu-with-css-target/#comment-207504
  */
 
@@ -200,14 +203,10 @@ a.sidebar-nav-item:focus {
   }
 }
 
-/* Hide the sidebar checkbox that we toggle with `.sidebar-toggle` */
-.sidebar-checkbox {
-  display: none;
-}
-
-/* Style the `label` that we use to target the `.sidebar-checkbox` */
+/* The button that opens and closes the sidebar */
 .sidebar-toggle {
   position: absolute;
+  z-index: 5; /* Above `.wrap`, which comes later in the page */
   top:  1rem;
   left: 1rem;
   display: block;
@@ -215,6 +214,7 @@ a.sidebar-nav-item:focus {
   padding: .5rem .65rem;
   color: #505050;
   background-color: #fff;
+  border: 0;
   border-radius: 4px;
   cursor: pointer;
 }
@@ -233,7 +233,7 @@ a.sidebar-nav-item:focus {
 }
 
 .sidebar-toggle:active,
-#sidebar-checkbox:checked ~ .sidebar-toggle {
+.sidebar-toggle[aria-expanded="true"] {
   color: #fff;
   background-color: #505050;
 }
@@ -277,13 +277,13 @@ a.sidebar-nav-item:focus {
           transition: transform .3s ease-in-out;
 }
 
-#sidebar-checkbox:checked + .sidebar {
+.sidebar-toggle[aria-expanded="true"] + .sidebar {
   z-index: 10;
   visibility: visible;
 }
-#sidebar-checkbox:checked ~ .sidebar,
-#sidebar-checkbox:checked ~ .wrap,
-#sidebar-checkbox:checked ~ .sidebar-toggle {
+.sidebar-toggle[aria-expanded="true"] ~ .sidebar,
+.sidebar-toggle[aria-expanded="true"] ~ .wrap,
+.sidebar-toggle[aria-expanded="true"] {
   -webkit-transform: translateX(14rem);
       -ms-transform: translateX(14rem);
           transform: translateX(14rem);
@@ -318,7 +318,7 @@ a.sidebar-nav-item:focus {
   display: block;
   margin-top: -.5rem;
   margin-bottom: 1rem;
-  color: #9a9a9a;
+  color: #717171;
 }
 
 /* Related posts */
@@ -336,10 +336,10 @@ a.sidebar-nav-item:focus {
 }
 .related-posts li small {
   font-size: 75%;
-  color: #999;
+  color: #717171;
 }
 .related-posts li a:hover {
-  color: #268bd2;
+  color: #2076b2;
   text-decoration: none;
 }
 .related-posts li a:hover small {
@@ -359,7 +359,7 @@ a.sidebar-nav-item:focus {
   margin-left: -1rem;
   margin-right: -1rem;
   font-family: "PT Sans", Helvetica, Arial, sans-serif;
-  color: #ccc;
+  color: #717171;
   text-align: center;
 }
 
@@ -415,9 +415,9 @@ a.pagination-item:hover {
   right: 1rem;
 }
 
-.layout-reverse #sidebar-checkbox:checked ~ .sidebar,
-.layout-reverse #sidebar-checkbox:checked ~ .wrap,
-.layout-reverse #sidebar-checkbox:checked ~ .sidebar-toggle {
+.layout-reverse .sidebar-toggle[aria-expanded="true"] ~ .sidebar,
+.layout-reverse .sidebar-toggle[aria-expanded="true"] ~ .wrap,
+.layout-reverse .sidebar-toggle[aria-expanded="true"] {
   -webkit-transform: translateX(-14rem);
       -ms-transform: translateX(-14rem);
           transform: translateX(-14rem);
@@ -434,7 +434,7 @@ a.pagination-item:hover {
 /* Red */
 .theme-base-08 .sidebar,
 .theme-base-08 .sidebar-toggle:active,
-.theme-base-08 #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-08 .sidebar-toggle[aria-expanded="true"] {
   background-color: #ac4142;
 }
 .theme-base-08 .container a,
@@ -446,7 +446,7 @@ a.pagination-item:hover {
 /* Orange */
 .theme-base-09 .sidebar,
 .theme-base-09 .sidebar-toggle:active,
-.theme-base-09 #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-09 .sidebar-toggle[aria-expanded="true"] {
   background-color: #d28445;
 }
 .theme-base-09 .container a,
@@ -458,7 +458,7 @@ a.pagination-item:hover {
 /* Yellow */
 .theme-base-0a .sidebar,
 .theme-base-0a .sidebar-toggle:active,
-.theme-base-0a #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0a .sidebar-toggle[aria-expanded="true"] {
   background-color: #f4bf75;
 }
 .theme-base-0a .container a,
@@ -470,7 +470,7 @@ a.pagination-item:hover {
 /* Green */
 .theme-base-0b .sidebar,
 .theme-base-0b .sidebar-toggle:active,
-.theme-base-0b #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0b .sidebar-toggle[aria-expanded="true"] {
   background-color: #90a959;
 }
 .theme-base-0b .container a,
@@ -482,7 +482,7 @@ a.pagination-item:hover {
 /* Cyan */
 .theme-base-0c .sidebar,
 .theme-base-0c .sidebar-toggle:active,
-.theme-base-0c #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0c .sidebar-toggle[aria-expanded="true"] {
   background-color: #75b5aa;
 }
 .theme-base-0c .container a,
@@ -494,7 +494,7 @@ a.pagination-item:hover {
 /* Blue */
 .theme-base-0d .sidebar,
 .theme-base-0d .sidebar-toggle:active,
-.theme-base-0d #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0d .sidebar-toggle[aria-expanded="true"] {
   background-color: #6a9fb5;
 }
 .theme-base-0d .container a,
@@ -506,7 +506,7 @@ a.pagination-item:hover {
 /* Magenta */
 .theme-base-0e .sidebar,
 .theme-base-0e .sidebar-toggle:active,
-.theme-base-0e #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0e .sidebar-toggle[aria-expanded="true"] {
   background-color: #aa759f;
 }
 .theme-base-0e .container a,
@@ -518,7 +518,7 @@ a.pagination-item:hover {
 /* Brown */
 .theme-base-0f .sidebar,
 .theme-base-0f .sidebar-toggle:active,
-.theme-base-0f #sidebar-checkbox:checked ~ .sidebar-toggle {
+.theme-base-0f .sidebar-toggle[aria-expanded="true"] {
   background-color: #8f5536;
 }
 .theme-base-0f .container a,
@@ -535,19 +535,19 @@ a.pagination-item:hover {
  * aside when toggled.
  */
 
-.sidebar-overlay #sidebar-checkbox:checked ~ .wrap {
+.sidebar-overlay .sidebar-toggle[aria-expanded="true"] ~ .wrap {
   -webkit-transform: translateX(0);
       -ms-transform: translateX(0);
           transform: translateX(0);
 }
-.sidebar-overlay #sidebar-checkbox:checked ~ .sidebar-toggle {
+.sidebar-overlay .sidebar-toggle[aria-expanded="true"] {
   box-shadow: 0 0 0 .25rem #fff;
 }
-.sidebar-overlay #sidebar-checkbox:checked ~ .sidebar {
+.sidebar-overlay .sidebar-toggle[aria-expanded="true"] ~ .sidebar {
   box-shadow: .25rem 0 .5rem rgba(0,0,0,.1);
 }
 
 /* Only one tweak for a reverse layout */
-.layout-reverse.sidebar-overlay #sidebar-checkbox:checked ~ .sidebar {
+.layout-reverse.sidebar-overlay .sidebar-toggle[aria-expanded="true"] ~ .sidebar {
   box-shadow: -.25rem 0 .5rem rgba(0,0,0,.1);
 }
